@@ -1,0 +1,42 @@
+SECTION 1: PSEUDOCODE PROBLEMS
+
+Problem PC-1: Prime Number Checker
+
+Pseudocode:
+
+BEGIN INPUT N
+
+    isPrime <- TRUE
+
+    FOR i <- 2 TO sqrt(N) DO
+        IF N MOD i = 0 THEN
+            isPrime <- FALSE
+            BREAK
+        END IF
+    END FOR
+
+    IF isPrime = TRUE THEN
+        OUTPUT "Prime"
+    ELSE
+        OUTPUT "Not Prime"
+    END IF
+
+END
+
+Problem PC-2: Number Digit Reversal
+
+Pseudocode:
+
+BEGIN INPUT N
+
+    reversed <- 0
+
+    WHILE N > 0 DO
+        digit <- N MOD 10
+        reversed <- reversed * 10 + digit
+        N <- N DIV 10
+    END WHILE
+
+    OUTPUT reversed
+
+END
